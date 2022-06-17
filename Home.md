@@ -9,10 +9,32 @@ Dokan is based on [Fake Store API](https://fakestoreapi.com/docs) and implementi
 
 The project is mainly using SPM as package manager. Thus, having a read in Swift Package Manager [docs](https://www.swift.org/package-manager/) will be very helpful 
 
-## Reading
 ### Week 1
 - [Swift Collection Types](https://docs.swift.org/swift-book/LanguageGuide/CollectionTypes.html)
 - [Swift Style Guide](https://google.github.io/swift)
 - [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
 
+
+### Week 2 
+- [Debugging with assert()](https://www.hackingwithswift.com/read/18/3/debugging-with-assert)
+- [Crashlytics iOS](https://firebase.google.com/docs/crashlytics/get-started?platform=ios)
+- [Datadog](https://www.datadoghq.com)
+- [Running Custom Scripts During a Build
+](https://developer.apple.com/documentation/xcode/running-custom-scripts-during-a-build?changes=_8)
+- [SwiftLint](https://github.com/realm/SwiftLint)
+
+A code snippet to get flags emojis from country code
+``` swift
+func flag(country: String) -> String {
+	let base: UInt32 = 127397
+	var s = ""
+	for v in country.unicodeScalars {
+		s.unicodeScalars.append(unicodeScalars(base + v.value)!)
+	}
+	return String(s)
+}
+//and here's how to use it:
+let s = flag(country: "DE") //🇩🇪
+
+```
 
