@@ -23,6 +23,7 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 ](https://developer.apple.com/documentation/xcode/running-custom-scripts-during-a-build?changes=_8)
 - [SwiftLint](https://github.com/realm/SwiftLint)
 - [Embarce Swift Generics (WWDC22)](https://developer.apple.com/wwdc22/110352)
+- [Design protocol interfaces in Swift](https://developer.apple.com/videos/play/wwdc2022/110353)
 
 A code snippet to get flags emojis from country code
 ``` swift
