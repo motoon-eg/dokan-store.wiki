@@ -16,6 +16,7 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 
 
 ### Week 2 
+- Sessions: [Day 1](https://drive.google.com/drive/folders/1VaeaEjyhFOA1nsxABi5VIRSf7hkdZszG) · [Day 2](https://drive.google.com/drive/folders/1v96pXdDh36oOXyVH5V6gY7QbiwuOa1bF)
 - [Debugging with assert()](https://www.hackingwithswift.com/read/18/3/debugging-with-assert)
 - [Crashlytics iOS](https://firebase.google.com/docs/crashlytics/get-started?platform=ios)
 - [Datadog](https://www.datadoghq.com)
@@ -27,6 +28,7 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 
 
 ### Week 3
+- Sessions: [Day 1](https://drive.google.com/drive/folders/1Z3iWL-jGmDgKVVhPeTcPEBzs1FDxufBf)
 - [Commonmark](https://commonmark.org/help/tutorial/)
 
 A code snippet to get flags emojis from country code
