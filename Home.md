@@ -30,6 +30,9 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 ### Week 3
 - Sessions: [Day 1](https://drive.google.com/drive/folders/1Z3iWL-jGmDgKVVhPeTcPEBzs1FDxufBf)
 - [Commonmark](https://commonmark.org/help/tutorial/)
+- [Clean Architecture with MVVM](https://github.com/kudoleh/iOS-Clean-Architecture-MVVM)
+- [Swift API Design Guidelines](https://www.swift.org/documentation/api-design-guidelines)
+
 
 A code snippet to get flags emojis from country code
 ``` swift
