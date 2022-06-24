@@ -25,6 +25,10 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - [Embarce Swift Generics (WWDC22)](https://developer.apple.com/wwdc22/110352)
 - [Design protocol interfaces in Swift](https://developer.apple.com/videos/play/wwdc2022/110353)
 
+
+### Week 3
+- [Commonmark](https://commonmark.org/help/tutorial/)
+
 A code snippet to get flags emojis from country code
 ``` swift
 func flag(country: String) -> String {
