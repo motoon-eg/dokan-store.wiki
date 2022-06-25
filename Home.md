@@ -32,6 +32,7 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - [Commonmark](https://commonmark.org/help/tutorial/)
 - [Clean Architecture with MVVM](https://github.com/kudoleh/iOS-Clean-Architecture-MVVM)
 - [Swift API Design Guidelines](https://www.swift.org/documentation/api-design-guidelines)
+- [Setup Entry screen programmatic](https://ios-course.cornellappdev.com/cheat-sheets/setting-up-a-new-xcode-project#setup-for-programmatic-autolayout)
 
 
 A code snippet to get flags emojis from country code
