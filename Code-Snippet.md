@@ -1,4 +1,4 @@
-#### A code snippet to get flags emojis from country code:
+#### Flags emojis from country code:
 
 ``` swift
 func flag(country: String) -> String {
@@ -9,7 +9,7 @@ func flag(country: String) -> String {
 	}
 	return String(s)
 }
-//and here's how to use it:
-let s = flag(country: "DE") //🇩🇪
 
+// Here's how to use it:
+let s = flag(country: "DE") //🇩🇪
 ```
