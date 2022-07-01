@@ -38,4 +38,5 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 
 
 ### Week 4
-- [Create Xcode File Template](https://johncodeos.com/how-to-create-custom-xcode-file-templates-using-swift/)
+- [Create Xcode File Template](https://johncodeos.com/how-to-create-custom-xcode-file-templates-using-swift/) - [Create Custom Xcode Templates
+](https://medium.com/mindful-engineering/create-custom-xcode-templates-908fdd14fbd8)
