@@ -35,3 +35,7 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - [Setup Entry screen programmatic](https://ios-course.cornellappdev.com/cheat-sheets/setting-up-a-new-xcode-project#setup-for-programmatic-autolayout)
 - [MVVM with IO](https://dev.to/jaimejazarenoiii/view-model-s-i-o-approach-applying-reactive-programming-1fl)
 - Create initial implementation for Logger [GitHub #28](https://github.com/motoon-eg/dokan-store/pull/28)
+
+
+### Week 4
+- [Create Xcode File Template](https://johncodeos.com/how-to-create-custom-xcode-file-templates-using-swift/)
