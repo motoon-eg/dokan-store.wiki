@@ -40,3 +40,4 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 ### Week 4
 - [Create Xcode File Template](https://johncodeos.com/how-to-create-custom-xcode-file-templates-using-swift/) - [Create Custom Xcode Templates
 ](https://medium.com/mindful-engineering/create-custom-xcode-templates-908fdd14fbd8)
+- [F.I.R.S.T principles of testing](https://medium.com/@tasdikrahman/f-i-r-s-t-principles-of-testing-1a497acda8d6)
