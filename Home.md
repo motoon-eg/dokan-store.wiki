@@ -43,3 +43,4 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 ](https://medium.com/mindful-engineering/create-custom-xcode-templates-908fdd14fbd8)
 - [F.I.R.S.T principles of testing](https://medium.com/@tasdikrahman/f-i-r-s-t-principles-of-testing-1a497acda8d6)
 - [The F.I.R.S.T. Principle in Unit Testing - App Developer Blog](https://www.appsdeveloperblog.com/the-first-principle-in-unit-testing)
+- [The Forbidden @inline Attribute in Swift](https://swiftrocks.com/the-forbidden-inline-attribute-in-swift)
