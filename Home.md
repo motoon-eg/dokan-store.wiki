@@ -38,16 +38,13 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 
 
 ### Week 4
-- Sessions: [Day 1](https://drive.google.com/drive/folders/1QWOvvZrFWvw8-5XS3KTOH03BPM0X5ZXJ)
+- Sessions: [Day 1](https://drive.google.com/drive/folders/1QWOvvZrFWvw8-5XS3KTOH03BPM0X5ZXJ) . [Day 2](https://drive.google.com/drive/folders/1XRN4lwiiNBmlV0nqB521AKcBjn_UUtwR)
+- Reading List: [Initialization](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html#) . [Deinitialization](https://docs.swift.org/swift-book/LanguageGuide/Deinitialization.html)
 - [Create Xcode File Template](https://johncodeos.com/how-to-create-custom-xcode-file-templates-using-swift/) - [Create Custom Xcode Templates
 ](https://medium.com/mindful-engineering/create-custom-xcode-templates-908fdd14fbd8)
 - [F.I.R.S.T principles of testing](https://medium.com/@tasdikrahman/f-i-r-s-t-principles-of-testing-1a497acda8d6)
 - [The F.I.R.S.T. Principle in Unit Testing - App Developer Blog](https://www.appsdeveloperblog.com/the-first-principle-in-unit-testing)
 - [The Forbidden @inline Attribute in Swift](https://swiftrocks.com/the-forbidden-inline-attribute-in-swift)
-
-
-
-### Week 5
-- Sessions: 
 - [ScrollView Tutorial](https://www.youtube.com/watch?v=0kL1pxExkLM&t=314s)
 - [Extension for UITextField to add password EyeToggle](https://www.linkedin.com/feed/update/urn:li:activity:6949980640876335106/?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28V2%2Curn%3Ali%3Aactivity%3A6949980640876335106%29)
+- [Awesome Swift - An awesome list of Swift related guides](https://github.com/matteocrippa/awesome-swift)
