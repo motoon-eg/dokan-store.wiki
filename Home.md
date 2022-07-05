@@ -49,5 +49,5 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 
 ### Week 5
 - Sessions: 
-- ScrollView: [Tutorial](https://www.youtube.com/watch?v=0kL1pxExkLM&t=314s)
-- 
+- [ScrollView Tutorial](https://www.youtube.com/watch?v=0kL1pxExkLM&t=314s)
+- [Extension for UITextField to add password EyeToggle](https://www.linkedin.com/feed/update/urn:li:activity:6949980640876335106/?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28V2%2Curn%3Ali%3Aactivity%3A6949980640876335106%29)
