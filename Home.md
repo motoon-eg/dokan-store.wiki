@@ -48,4 +48,6 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 
 
 ### Week 5
+- Sessions: 
 - ScrollView: [Tutorial](https://www.youtube.com/watch?v=0kL1pxExkLM&t=314s)
+- 
