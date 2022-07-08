@@ -48,3 +48,9 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - [ScrollView Tutorial](https://www.youtube.com/watch?v=0kL1pxExkLM&t=314s)
 - [Extension for UITextField to add password EyeToggle](https://www.linkedin.com/feed/update/urn:li:activity:6949980640876335106/?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28V2%2Curn%3Ali%3Aactivity%3A6949980640876335106%29)
 - [Awesome Swift - An awesome list of Swift related guides](https://github.com/matteocrippa/awesome-swift)
+
+### Week 5
+- Sessions: [Day 1](https://drive.google.com/drive/folders/15UCw1Nt5ar5n_ffpZ6r0Wp1qiU3n_H_v) . Day 2 (Eid Vacation)
+- Reading List: [Initialization](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html#) . [Deinitialization](https://docs.swift.org/swift-book/LanguageGuide/Deinitialization.html) . [Optional Chaining](https://docs.swift.org/swift-book/LanguageGuide/OptionalChaining.html) . [Error Handling](https://docs.swift.org/swift-book/LanguageGuide/ErrorHandling.html)
+- [SwiftGen Tutorial for iOS](https://www.raywenderlich.com/23709326-swiftgen-tutorial-for-ios)
+- [Apple - Typography](https://developer.apple.com/design/human-interface-guidelines/foundations/typography/)
