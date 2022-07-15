@@ -50,13 +50,13 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - [Awesome Swift - An awesome list of Swift related guides](https://github.com/matteocrippa/awesome-swift)
 
 ### Week 5
-- Sessions: [Day 1](https://drive.google.com/drive/folders/15UCw1Nt5ar5n_ffpZ6r0Wp1qiU3n_H_v) . Day 2 (Eid Vacation)
+- Sessions: [Day](https://drive.google.com/drive/folders/15UCw1Nt5ar5n_ffpZ6r0Wp1qiU3n_H_v)
 - Reading List: [Initialization](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html#) . [Deinitialization](https://docs.swift.org/swift-book/LanguageGuide/Deinitialization.html) . [Optional Chaining](https://docs.swift.org/swift-book/LanguageGuide/OptionalChaining.html) . [Error Handling](https://docs.swift.org/swift-book/LanguageGuide/ErrorHandling.html)
 - [SwiftGen Tutorial for iOS](https://www.raywenderlich.com/23709326-swiftgen-tutorial-for-ios)
 - [Apple - Typography](https://developer.apple.com/design/human-interface-guidelines/foundations/typography/)
 
 ### Week 6
-- Sessions: [Day 1](https://drive.google.com/drive/folders/1xCMbxXCWnP0fLpsvaGsG4vayWXPXW5Zy)
+- Sessions: [Day](https://drive.google.com/drive/folders/1xCMbxXCWnP0fLpsvaGsG4vayWXPXW5Zy)
 - Reading List: [Concurrency](https://docs.swift.org/swift-book/LanguageGuide/Concurrency.html) . [Type Casting](https://docs.swift.org/swift-book/LanguageGuide/TypeCasting.html)
 - Week target: [Product Details Screen](https://www.figma.com/file/qlqfcxV2osGhV6xIHSoatM/E-Commerce-Mobile-Apps-%231-(Community)?node-id=2%3A1494)
 - [UITextField](https://developer.apple.com/documentation/uikit/uitextfield)
