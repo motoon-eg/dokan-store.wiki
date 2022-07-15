@@ -58,8 +58,11 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 ### Week 6
 - Sessions: [Day 1](https://drive.google.com/drive/folders/1xCMbxXCWnP0fLpsvaGsG4vayWXPXW5Zy)
 - Reading List: [Concurrency](https://docs.swift.org/swift-book/LanguageGuide/Concurrency.html) . [Type Casting](https://docs.swift.org/swift-book/LanguageGuide/TypeCasting.html)
+- Week target: [Product Details Screen](https://www.figma.com/file/qlqfcxV2osGhV6xIHSoatM/E-Commerce-Mobile-Apps-%231-(Community)?node-id=2%3A1494)
 - [UITextField](https://developer.apple.com/documentation/uikit/uitextfield)
 - [The Power of UICollectionView Compositional Layout | Swift | UIKit](https://mirror-medium.com/?m=https%3A%2F%2Fmedium.com%2F%40oradwan037%2Fthe-power-of-uicollectionview-compositional-layout-swift-uikit-ec2d817eb15c)
 - [Swift — Creating a Custom View From a XIB (Updated for Swift 5)](https://mirror-medium.com/?m=https%3A%2F%2Fmedium.com%2Fm%2Fglobal-identity%3FredirectUrl%3Dhttps%253A%252F%252Fbetterprogramming.pub%252Fswift-3-creating-a-custom-view-from-a-xib-ecdfe5b3a960)
 - [Encodable and Decodable in Swift 4](https://mirror-medium.com/?m=https%3A%2F%2Fmedium.com%2F%40manojkarkie%2Fencodable-and-decodable-in-swift-4-747328a7c7c5)
-- Stars: ⭐️ @MarwaEbrahem (Question of the week) ⭐️ @ahmdyasser (Top Contributor)
+- Stars: 
+  - ⭐️ @MarwaEbrahem (Question of the week) 
+  - ⭐️ @ahmdyasser (Top Contributor)
