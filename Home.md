@@ -64,5 +64,5 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - [Swift — Creating a Custom View From a XIB (Updated for Swift 5)](https://mirror-medium.com/?m=https%3A%2F%2Fmedium.com%2Fm%2Fglobal-identity%3FredirectUrl%3Dhttps%253A%252F%252Fbetterprogramming.pub%252Fswift-3-creating-a-custom-view-from-a-xib-ecdfe5b3a960)
 - [Encodable and Decodable in Swift 4](https://mirror-medium.com/?m=https%3A%2F%2Fmedium.com%2F%40manojkarkie%2Fencodable-and-decodable-in-swift-4-747328a7c7c5)
 - Stars: 
-  - ⭐️ @MarwaEbrahem (Question of the week) 
-  - ⭐️ @ahmdyasser (Top Contributor)
+  - ⭐️ Question of the week: [@MarwaEbrahem](https://github.com/MarwaEbrahem) 
+  - ⭐️ Top Contributor: [@ahmdyasser](https://github.com/ahmdyasser)
