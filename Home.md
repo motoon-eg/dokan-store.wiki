@@ -56,7 +56,7 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - [Apple - Typography](https://developer.apple.com/design/human-interface-guidelines/foundations/typography/)
 
 ### Week 6
-- Sessions: [Day](https://drive.google.com/drive/folders/1xCMbxXCWnP0fLpsvaGsG4vayWXPXW5Zy)
+- Session: [Day](https://drive.google.com/drive/folders/1xCMbxXCWnP0fLpsvaGsG4vayWXPXW5Zy)
 - Reading List: [Concurrency](https://docs.swift.org/swift-book/LanguageGuide/Concurrency.html) . [Type Casting](https://docs.swift.org/swift-book/LanguageGuide/TypeCasting.html)
 - Week target: [Product Details Screen](https://www.figma.com/file/qlqfcxV2osGhV6xIHSoatM/E-Commerce-Mobile-Apps-%231-(Community)?node-id=2%3A1494)
 - [UITextField](https://developer.apple.com/documentation/uikit/uitextfield)
@@ -66,3 +66,8 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - Stars: 
   - ⭐️ Question of the week: [@MarwaEbrahem](https://github.com/MarwaEbrahem) 
   - ⭐️ Top Contributor: [@ahmdyasser](https://github.com/ahmdyasser)
+
+### Week 7
+- Session: [Day](https://drive.google.com/drive/folders/1USaexM7lxfZuLi2XUiIBLgmdh1qFs0ev?usp=sharing)
+- Reading List: [Nested Types](https://docs.swift.org/swift-book/LanguageGuide/NestedTypes.html) . [Extensions](https://docs.swift.org/swift-book/LanguageGuide/Extensions.html) . [Protocols](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)
+- Week target: Continue working on [Product Details Screen](https://www.figma.com/file/qlqfcxV2osGhV6xIHSoatM/E-Commerce-Mobile-Apps-%231-(Community)?node-id=2%3A1494)
