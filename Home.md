@@ -79,3 +79,4 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - [Hacking with Swift | How to cancel a Task](https://www.hackingwithswift.com/quick-start/concurrency/how-to-cancel-a-task)
 - [Wrapping existing asynchronous code in async/await in Swift](https://www.donnywals.com/wrapping-existing-asynchronous-code-in-async-await-in-swift/)
 - [SwiftLee | Thread Sanitizer explained: Data Races in Swift](https://www.avanderlee.com/swift/thread-sanitizer-data-races/)
+- [What is iOS Concurrency - Mohamed Tarek | SwiftZilla | (عربي)](https://www.youtube.com/watch?v=lKFTmP5LOOE)
