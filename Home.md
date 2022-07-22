@@ -72,7 +72,7 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - Reading List: [Nested Types](https://docs.swift.org/swift-book/LanguageGuide/NestedTypes.html) . [Extensions](https://docs.swift.org/swift-book/LanguageGuide/Extensions.html) . [Protocols](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)
 - Week target: Continue working on [Product Details Screen](https://www.figma.com/file/qlqfcxV2osGhV6xIHSoatM/E-Commerce-Mobile-Apps-%231-(Community)?node-id=2%3A1494)
 - [Test Doubles in Swift – Dummy, Stub, Fake, Mock and Spy](https://www.appsdeveloperblog.com/test-doubles-in-swift-dummy-stub-fake-mock-and-spy/)
-- [Kingfisher](https://github.com/onevcat/Kingfisher)
+- [Download Image or File From URL In Swift 5 Using URLSession](https://www.advancedswift.com/download-and-cache-images-in-swift)
 - [Working with files and folders in Swift](https://www.swiftbysundell.com/articles/working-with-files-and-folders-in-swift/)
 - [Creating a personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)
 - [Swift Vapor](https://vapor.codes/)
