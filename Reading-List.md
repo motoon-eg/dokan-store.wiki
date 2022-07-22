@@ -1,4 +1,5 @@
-### Swift Language Guide [Link](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html)
+## Swift Language Guide: 
+[🔗 Link](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html)
 - [x] [The Basics](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html#) [✅ Week 1]
 - [x] [Basic Operators](https://docs.swift.org/swift-book/LanguageGuide/BasicOperators.html) [✅ Week 1]
 - [x] [Strings and Characters](https://docs.swift.org/swift-book/LanguageGuide/StringsAndCharacters.html) [✅ Week 1]
@@ -27,3 +28,9 @@
 - [ ] [Memory Safety](https://docs.swift.org/swift-book/LanguageGuide/MemorySafety.html)
 - [ ] [Access Control](https://docs.swift.org/swift-book/LanguageGuide/AccessControl.html)
 - [ ] [Advanced Operators](https://docs.swift.org/swift-book/LanguageGuide/AdvancedOperators.html)
+
+## Google | Swift Style Guide: 
+[🔗 Link](https://google.github.io/swift)
+
+## The Official raywenderlich.com Swift Style Guide
+[🔗 Link](https://github.com/raywenderlich/swift-style-guide)
