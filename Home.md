@@ -81,6 +81,6 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - [SwiftLee | Thread Sanitizer explained: Data Races in Swift](https://www.avanderlee.com/swift/thread-sanitizer-data-races/)
 - [What is iOS Concurrency - Mohamed Tarek | SwiftZilla | (عربي)](https://www.youtube.com/watch?v=lKFTmP5LOOE)
 
-## Week 8
+### Week 8
 - Sessions: [Day 1](https://drive.google.com/drive/folders/17pK-pwSS4UInIn1KrV2v323fuL2bo5kK)
 - Apply [SwiftFormat](https://github.com/nicklockwood/SwiftFormat) in [#83](https://github.com/motoon-eg/dokan-store/pull/83) & [#84](https://github.com/motoon-eg/dokan-store/pull/84)
