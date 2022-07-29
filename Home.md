@@ -85,11 +85,6 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - Sessions: [Day 1](https://drive.google.com/drive/folders/17pK-pwSS4UInIn1KrV2v323fuL2bo5kK)
 - Apply [SwiftFormat](https://github.com/nicklockwood/SwiftFormat) in [#83](https://github.com/motoon-eg/dokan-store/pull/83) & [#84](https://github.com/motoon-eg/dokan-store/pull/84)
 - Stars:
-  - :star:️ Questions of the week: 
-[@Ahmed Nagy](https://motooniosteam.slack.com/team/U03K9CDMGDA)
- & 
-[@Omar Radwan](https://motooniosteam.slack.com/team/U03KKKZ683B)
+  - :star:️ Questions of the week: [@Ahmed Nagy](https://github.com/ahmednaagy) & [@Omar Radwan](https://github.com/oradwanomar)
   - :star:️ Clean Code: 
-[@Marwa Shanab](https://motooniosteam.slack.com/team/U03K70QSJM8)
- & 
-[@Ziad](https://motooniosteam.slack.com/team/U03JSCBEDUP)
+[@MarwaEbrahem](https://github.com/MarwaEbrahem) & [@Ziad](https://github.com/ziadali22)
