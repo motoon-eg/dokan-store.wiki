@@ -86,6 +86,8 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - Reading List: [Generics](https://docs.swift.org/swift-book/LanguageGuide/Generics.html) . [Opaque Types](https://docs.swift.org/swift-book/LanguageGuide/OpaqueTypes.html)
 - Apply [SwiftFormat](https://github.com/nicklockwood/SwiftFormat) in [#83](https://github.com/motoon-eg/dokan-store/pull/83) & [#84](https://github.com/motoon-eg/dokan-store/pull/84)
 - Stars:
-  - :star:️ Questions of the week: [@Ahmed Nagy](https://github.com/ahmednaagy) (2x) & [@Omar Radwan](https://github.com/oradwanomar) & [@RaniaZeid](https://github.com/RaniaZeid)
+  - :star:️ Question of the week: [@Ahmed Nagy](https://github.com/ahmednaagy) (2x)
+  - :star:️ Question of the week: [@Omar Radwan](https://github.com/oradwanomar)
+  - :star:️ Question of the week: [@RaniaZeid](https://github.com/RaniaZeid)
   - :star:️ Clean Code: 
 [@MarwaEbrahem](https://github.com/MarwaEbrahem) & [@Ziad](https://github.com/ziadali22)
