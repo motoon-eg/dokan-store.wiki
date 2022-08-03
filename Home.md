@@ -85,6 +85,8 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - Sessions: [Day 1](https://drive.google.com/drive/folders/17pK-pwSS4UInIn1KrV2v323fuL2bo5kK) . [Day 2](https://drive.google.com/drive/folders/1L6HFvyeLstf8W-jPL8LLQENPVy_fB5SU)
 - Reading List: [Generics](https://docs.swift.org/swift-book/LanguageGuide/Generics.html) . [Opaque Types](https://docs.swift.org/swift-book/LanguageGuide/OpaqueTypes.html)
 - Apply [SwiftFormat](https://github.com/nicklockwood/SwiftFormat) in [#83](https://github.com/motoon-eg/dokan-store/pull/83) & [#84](https://github.com/motoon-eg/dokan-store/pull/84)
+- [Dependency inversion principle](https://en.wikipedia.org/wiki/Dependency_inversion_principle)
+- [SkeletonView](https://github.com/Juanpe/SkeletonView)
 - Stars:
   - :star:️ Question of the week: [@Ahmed Nagy](https://github.com/ahmednaagy) (2x)
   - :star:️ Question of the week: [@Omar Radwan](https://github.com/oradwanomar)
