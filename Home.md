@@ -103,3 +103,5 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - [Xcode Cloud](https://developer.apple.com/xcode-cloud/)
 - Principles: [KISS](https://www.interaction-design.org/literature/article/kiss-keep-it-simple-stupid-a-design-principle) . [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
 - [GET vs. POST](https://www.diffen.com/difference/GET-vs-POST-HTTP-Requests)
+- [Managing different Environments using XCode Build Schemes and Configurations](https://mirror-medium.com/?m=https%3A%2F%2Fmedium.com%2Fflawless-app-stories%2Fmanaging-different-environments-using-xcode-build-schemes-and-configurations-af7c43f5be19%23%3A%7E%3Atext%3DXcode%2520Scheme%2C%28framework%2520or%2520app%2520bundle%29.)
+- 
