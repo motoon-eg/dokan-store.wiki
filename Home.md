@@ -93,3 +93,13 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
   - :star:️ Question of the week: [@RaniaZeid](https://github.com/RaniaZeid)
   - :star:️ Clean Code: 
 [@MarwaEbrahem](https://github.com/MarwaEbrahem) & [@Ziad](https://github.com/ziadali22)
+
+### Week 8
+- Sessions: [Day 1](https://drive.google.com/drive/folders/)
+- Reading List: [Automatic Reference Counting](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html#)
+- Apply networking layer added on [#5](https://github.com/motoon-eg/dokan-store/pull/5)
+- [What is CI/ CD and how it works](https://www.synopsys.com/glossary/what-is-cicd.html)
+- [Fastlane | App automation done right](https://fastlane.tools)
+- [Xcode Cloud](https://developer.apple.com/xcode-cloud/)
+- Principles: [KISS](https://www.interaction-design.org/literature/article/kiss-keep-it-simple-stupid-a-design-principle) . [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
+- [GET vs. POST](https://www.diffen.com/difference/GET-vs-POST-HTTP-Requests)
