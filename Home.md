@@ -97,7 +97,6 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 ### Week 8
 - Sessions: [Day 1](https://drive.google.com/drive/folders/)
 - Reading List: [Automatic Reference Counting](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html#)
-- Apply networking layer added on [#5](https://github.com/motoon-eg/dokan-store/pull/5)
 - [What is CI/ CD and how it works](https://www.synopsys.com/glossary/what-is-cicd.html)
 - [Fastlane | App automation done right](https://fastlane.tools)
 - [Xcode Cloud](https://developer.apple.com/xcode-cloud/)
@@ -105,3 +104,6 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - [GET vs. POST](https://www.diffen.com/difference/GET-vs-POST-HTTP-Requests)
 - [Managing different Environments using XCode Build Schemes and Configurations](https://mirror-medium.com/?m=https%3A%2F%2Fmedium.com%2Fflawless-app-stories%2Fmanaging-different-environments-using-xcode-build-schemes-and-configurations-af7c43f5be19%23%3A%7E%3Atext%3DXcode%2520Scheme%2C%28framework%2520or%2520app%2520bundle%29.)
 - Opaque return types in Swift: [Hacking with Swift](https://www.hackingwithswift.com/articles/187/how-to-use-opaque-return-types-in-swift-5-1) . [SwiftLee](https://www.avanderlee.com/swift/some-opaque-types/)
+- Milestones: 
+  - Integrate CircleCI into the GitFlow: [#95](https://github.com/motoon-eg/dokan-store/pull/95)
+  - Apply networking layer [#5](https://github.com/motoon-eg/dokan-store/pull/5)
