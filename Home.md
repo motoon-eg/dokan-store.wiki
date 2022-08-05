@@ -95,7 +95,7 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 [@MarwaEbrahem](https://github.com/MarwaEbrahem) & [@Ziad](https://github.com/ziadali22)
 
 ### Week 8
-- Sessions: [Day 1](https://drive.google.com/drive/folders/)
+- Sessions: [Day 1](#)
 - Reading List: [Automatic Reference Counting](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html#)
 - [What is CI/ CD and how it works](https://www.synopsys.com/glossary/what-is-cicd.html)
 - [Fastlane | App automation done right](https://fastlane.tools)
