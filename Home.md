@@ -107,3 +107,7 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - Milestones: 
   - Integrate CircleCI into the GitFlow: [#95](https://github.com/motoon-eg/dokan-store/pull/95)
   - Apply networking layer [#5](https://github.com/motoon-eg/dokan-store/pull/5)
+
+### Week 10
+- Sessions: [Day](https://drive.google.com/drive/folders/1lsehuq1q4fYoGuRimP1kFYoTty09B6-d)
+- Reading List: [Memory Safety](https://docs.swift.org/swift-book/LanguageGuide/MemorySafety.html) . [Access Control](https://docs.swift.org/swift-book/LanguageGuide/AccessControl.html#) . [Advanced Operators](https://docs.swift.org/swift-book/LanguageGuide/AdvancedOperators.html)
