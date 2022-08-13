@@ -114,3 +114,12 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - **How to apply clean architecture cycle through Application → Core → Networking → Domain with `Service Locator`**: [#108](https://github.com/motoon-eg/dokan-store/pull/108)
 - [The Clean Code Blog by Robert C. Martin (Uncle Bob)](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
 - [[Some keyword in Swift: Opaque types explained with code examples](https://www.avanderlee.com/swift/some-opaque-types/)](https://www.avanderlee.com/swift/some-opaque-types/)
+- Final Screen Tasks:
+  1. [Product Details](https://www.figma.com/file/qlqfcxV2osGhV6xIHSoatM/E-Commerce-Mobile-Apps-%231-(Community)?node-id=2%3A1494)
+      - 🎯 [ahmdyasser](https://github.com/ahmdyasser) . [oradwanomar](https://github.com/oradwanomar)
+  2. [Review Product](https://www.figma.com/file/qlqfcxV2osGhV6xIHSoatM/E-Commerce-Mobile-Apps-%231-(Community)?node-id=2%3A1552)
+      - 🎯 [MarwaEbrahem](https://github.com/MarwaEbrahem) . [claramounir](https://github.com/claramounir)
+  3. [Seller Info](https://www.figma.com/file/qlqfcxV2osGhV6xIHSoatM/E-Commerce-Mobile-Apps-%231-(Community)?node-id=2%3A1625)
+      - 🎯 [ziadali22](https://github.com/ziadali22) . [RaniaZeid](https://github.com/RaniaZeid)
+  4. [Category List](https://www.figma.com/file/qlqfcxV2osGhV6xIHSoatM/E-Commerce-Mobile-Apps-%231-(Community)?node-id=2%3A986)
+      - 🎯 [HebaMad](https://github.com/HebaMad) . [ahmednaagy](https://github.com/ahmednaagy)
