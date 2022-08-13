@@ -111,3 +111,6 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 ### Week 10
 - Sessions: [Day](https://drive.google.com/drive/folders/1lsehuq1q4fYoGuRimP1kFYoTty09B6-d)
 - Reading List: [Memory Safety](https://docs.swift.org/swift-book/LanguageGuide/MemorySafety.html) . [Access Control](https://docs.swift.org/swift-book/LanguageGuide/AccessControl.html#) . [Advanced Operators](https://docs.swift.org/swift-book/LanguageGuide/AdvancedOperators.html)
+- **How to apply clean architecture cycle through Application → Core → Networking → Domain with `Service Locator`**: [#108](https://github.com/motoon-eg/dokan-store/pull/108)
+- [The Clean Code Blog by Robert C. Martin (Uncle Bob)](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
+- [[Some keyword in Swift: Opaque types explained with code examples](https://www.avanderlee.com/swift/some-opaque-types/)](https://www.avanderlee.com/swift/some-opaque-types/)
