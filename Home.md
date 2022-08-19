@@ -128,3 +128,10 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 
 ### Week 11
 - Sessions: [Week 11](https://drive.google.com/drive/folders/1z3VJ8e2Y8W41_3Yh-nbV0fIuq-msE3ht)
+- Apply Coordinator Pattern for Navigation Flow: [#118](https://github.com/motoon-eg/dokan-store/pull/118)
+- [The Coordinator (by. Soroush Khanlou)](https://khanlou.com/2015/01/the-coordinator)
+- [Understanding MVVM-C](https://www.linkedin.com/pulse/understanding-mvvm-c-budhabhooshan-patil/?trk=articles_directory)
+- [Coordinator Pattern (by Joshua Greene)](https://www.raywenderlich.com/books/design-patterns-by-tutorials/v3.0/chapters/23-coordinator-pattern)
+- [Unwrap or throw: Exploring solutions in Swift](https://www.avanderlee.com/swift/unwrap-or-throw/)
+- [OptionSet](https://developer.apple.com/documentation/swift/optionset)
+- 📚 [iOS Programming: The Big Nerd Ranch Guide (7th Edition)](https://bignerdranch.com/books/ios-programming-the-big-nerd-ranch-guide-7th-edition/)
