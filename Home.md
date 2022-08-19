@@ -10,13 +10,14 @@ Dokan is based on [Fake Store API](https://fakestoreapi.com/docs) and implementi
 The project is mainly using SPM as package manager. Thus, having a read in Swift Package Manager [docs](https://www.swift.org/package-manager/) will be very helpful 
 
 ### Week 1
+- Sessions: Will be added later. 
 - [Swift Collection Types](https://docs.swift.org/swift-book/LanguageGuide/CollectionTypes.html)
 - [Swift Style Guide](https://google.github.io/swift)
 - [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
 
 
 ### Week 2 
-- Sessions: [Day 1](https://drive.google.com/drive/folders/1VaeaEjyhFOA1nsxABi5VIRSf7hkdZszG) · [Day 2](https://drive.google.com/drive/folders/1v96pXdDh36oOXyVH5V6gY7QbiwuOa1bF)
+- Sessions: [Week 2 - Day 1](https://drive.google.com/drive/folders/1VaeaEjyhFOA1nsxABi5VIRSf7hkdZszG) · [Week 2 - Day 2](https://drive.google.com/drive/folders/1v96pXdDh36oOXyVH5V6gY7QbiwuOa1bF)
 - [Debugging with assert()](https://www.hackingwithswift.com/read/18/3/debugging-with-assert)
 - [Crashlytics iOS](https://firebase.google.com/docs/crashlytics/get-started?platform=ios)
 - [Datadog](https://www.datadoghq.com)
@@ -28,7 +29,7 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 
 
 ### Week 3
-- Sessions: [Day 1](https://drive.google.com/drive/folders/1Z3iWL-jGmDgKVVhPeTcPEBzs1FDxufBf) . [Day 2](https://drive.google.com/drive/folders/1R1wb1c0bXAdjT_pPz8zKt58F4PHJ3yDF)
+- Sessions: [Week 3 - Day 1](https://drive.google.com/drive/folders/1Z3iWL-jGmDgKVVhPeTcPEBzs1FDxufBf) . [Week 3 = Day 2](https://drive.google.com/drive/folders/1R1wb1c0bXAdjT_pPz8zKt58F4PHJ3yDF)
 - [Commonmark](https://commonmark.org/help/tutorial/)
 - [Clean Architecture with MVVM](https://github.com/kudoleh/iOS-Clean-Architecture-MVVM)
 - [Swift API Design Guidelines](https://www.swift.org/documentation/api-design-guidelines)
@@ -38,7 +39,7 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 
 
 ### Week 4
-- Sessions: [Day 1](https://drive.google.com/drive/folders/1QWOvvZrFWvw8-5XS3KTOH03BPM0X5ZXJ) . [Day 2](https://drive.google.com/drive/folders/1XRN4lwiiNBmlV0nqB521AKcBjn_UUtwR)
+- Sessions: [Week 4 - Day 1](https://drive.google.com/drive/folders/1QWOvvZrFWvw8-5XS3KTOH03BPM0X5ZXJ) . [Week 4 - Day 2](https://drive.google.com/drive/folders/1XRN4lwiiNBmlV0nqB521AKcBjn_UUtwR)
 - Reading List: [Initialization](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html#) . [Deinitialization](https://docs.swift.org/swift-book/LanguageGuide/Deinitialization.html)
 - [Create Xcode File Template](https://johncodeos.com/how-to-create-custom-xcode-file-templates-using-swift/) - [Create Custom Xcode Templates
 ](https://medium.com/mindful-engineering/create-custom-xcode-templates-908fdd14fbd8)
@@ -50,13 +51,13 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - [Awesome Swift - An awesome list of Swift related guides](https://github.com/matteocrippa/awesome-swift)
 
 ### Week 5
-- Sessions: [Day](https://drive.google.com/drive/folders/15UCw1Nt5ar5n_ffpZ6r0Wp1qiU3n_H_v)
+- Sessions: [Week 5](https://drive.google.com/drive/folders/15UCw1Nt5ar5n_ffpZ6r0Wp1qiU3n_H_v)
 - Reading List: [Initialization](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html#) . [Deinitialization](https://docs.swift.org/swift-book/LanguageGuide/Deinitialization.html) . [Optional Chaining](https://docs.swift.org/swift-book/LanguageGuide/OptionalChaining.html) . [Error Handling](https://docs.swift.org/swift-book/LanguageGuide/ErrorHandling.html)
 - [SwiftGen Tutorial for iOS](https://www.raywenderlich.com/23709326-swiftgen-tutorial-for-ios)
 - [Apple - Typography](https://developer.apple.com/design/human-interface-guidelines/foundations/typography/)
 
 ### Week 6
-- Session: [Day](https://drive.google.com/drive/folders/1xCMbxXCWnP0fLpsvaGsG4vayWXPXW5Zy)
+- Session: [Week 6](https://drive.google.com/drive/folders/1xCMbxXCWnP0fLpsvaGsG4vayWXPXW5Zy)
 - Reading List: [Concurrency](https://docs.swift.org/swift-book/LanguageGuide/Concurrency.html) . [Type Casting](https://docs.swift.org/swift-book/LanguageGuide/TypeCasting.html)
 - Week target: [Product Details Screen](https://www.figma.com/file/qlqfcxV2osGhV6xIHSoatM/E-Commerce-Mobile-Apps-%231-(Community)?node-id=2%3A1494)
 - [UITextField](https://developer.apple.com/documentation/uikit/uitextfield)
@@ -68,7 +69,7 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
   - ⭐️ Top Contributor: [@ahmdyasser](https://github.com/ahmdyasser)
 
 ### Week 7
-- Session: [Day](https://drive.google.com/drive/folders/1USaexM7lxfZuLi2XUiIBLgmdh1qFs0ev?usp=sharing)
+- Session: [Week 7](https://drive.google.com/drive/folders/1USaexM7lxfZuLi2XUiIBLgmdh1qFs0ev?usp=sharing)
 - Reading List: [Nested Types](https://docs.swift.org/swift-book/LanguageGuide/NestedTypes.html) . [Extensions](https://docs.swift.org/swift-book/LanguageGuide/Extensions.html) . [Protocols](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)
 - Week target: Continue working on [Product Details Screen](https://www.figma.com/file/qlqfcxV2osGhV6xIHSoatM/E-Commerce-Mobile-Apps-%231-(Community)?node-id=2%3A1494)
 - [Test Doubles in Swift – Dummy, Stub, Fake, Mock and Spy](https://www.appsdeveloperblog.com/test-doubles-in-swift-dummy-stub-fake-mock-and-spy/)
@@ -82,7 +83,7 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - [What is iOS Concurrency - Mohamed Tarek | SwiftZilla | (عربي)](https://www.youtube.com/watch?v=lKFTmP5LOOE)
 
 ### Week 8
-- Sessions: [Day 1](https://drive.google.com/drive/folders/17pK-pwSS4UInIn1KrV2v323fuL2bo5kK) . [Day 2](https://drive.google.com/drive/folders/1L6HFvyeLstf8W-jPL8LLQENPVy_fB5SU)
+- Sessions: [Week 8 - Day 1](https://drive.google.com/drive/folders/17pK-pwSS4UInIn1KrV2v323fuL2bo5kK) . [Week 8 - Day 2](https://drive.google.com/drive/folders/1L6HFvyeLstf8W-jPL8LLQENPVy_fB5SU)
 - Reading List: [Generics](https://docs.swift.org/swift-book/LanguageGuide/Generics.html) . [Opaque Types](https://docs.swift.org/swift-book/LanguageGuide/OpaqueTypes.html)
 - Apply [SwiftFormat](https://github.com/nicklockwood/SwiftFormat) in [#83](https://github.com/motoon-eg/dokan-store/pull/83) & [#84](https://github.com/motoon-eg/dokan-store/pull/84)
 - [Dependency inversion principle](https://en.wikipedia.org/wiki/Dependency_inversion_principle)
@@ -95,7 +96,7 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 [@MarwaEbrahem](https://github.com/MarwaEbrahem) & [@Ziad](https://github.com/ziadali22)
 
 ### Week 9
-- Sessions: [Day](https://drive.google.com/drive/folders/1Mx0c5nc343da7jmqZse1_6DzNxgvz19s)
+- Sessions: [Week 9](https://drive.google.com/drive/folders/1Mx0c5nc343da7jmqZse1_6DzNxgvz19s)
 - Reading List: [Automatic Reference Counting](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html#)
 - [What is CI/ CD and how it works](https://www.synopsys.com/glossary/what-is-cicd.html)
 - [Fastlane | App automation done right](https://fastlane.tools)
@@ -109,7 +110,7 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
   - Apply networking layer [#5](https://github.com/motoon-eg/dokan-store/pull/5)
 
 ### Week 10
-- Sessions: [Day](https://drive.google.com/drive/folders/1lsehuq1q4fYoGuRimP1kFYoTty09B6-d)
+- Sessions: [Week 10](https://drive.google.com/drive/folders/1lsehuq1q4fYoGuRimP1kFYoTty09B6-d)
 - Reading List: [Memory Safety](https://docs.swift.org/swift-book/LanguageGuide/MemorySafety.html) . [Access Control](https://docs.swift.org/swift-book/LanguageGuide/AccessControl.html#) . [Advanced Operators](https://docs.swift.org/swift-book/LanguageGuide/AdvancedOperators.html)
 - **How to apply clean architecture cycle through Application → Core → Networking → Domain with `Service Locator`**: [#108](https://github.com/motoon-eg/dokan-store/pull/108)
 - [The Clean Code Blog by Robert C. Martin (Uncle Bob)](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
@@ -123,3 +124,7 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
       - 🎯 [ziadali22](https://github.com/ziadali22) . [RaniaZeid](https://github.com/RaniaZeid)
   4. [Category List](https://www.figma.com/file/qlqfcxV2osGhV6xIHSoatM/E-Commerce-Mobile-Apps-%231-(Community)?node-id=2%3A986)
       - 🎯 [HebaMad](https://github.com/HebaMad) . [ahmednaagy](https://github.com/ahmednaagy)
+
+
+### Week 11
+- Sessions: [Week 11](https://drive.google.com/drive/folders/1z3VJ8e2Y8W41_3Yh-nbV0fIuq-msE3ht)
