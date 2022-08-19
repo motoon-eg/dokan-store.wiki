@@ -135,3 +135,6 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - [Unwrap or throw: Exploring solutions in Swift](https://www.avanderlee.com/swift/unwrap-or-throw/)
 - [OptionSet](https://developer.apple.com/documentation/swift/optionset)
 - 📚 [iOS Programming: The Big Nerd Ranch Guide (7th Edition)](https://bignerdranch.com/books/ios-programming-the-big-nerd-ranch-guide-7th-edition/)
+- Data Structure Resources:
+  - [CoderHub (Arabic)](https://coderhub.sa)
+  - 📚 [Grokking Algorithms: An Illustrated Guide for Programmers and Other Curious People](https://www.amazon.com/Grokking-Algorithms-illustrated-programmers-curious/dp/1617292230)
