@@ -141,4 +141,4 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 
 
 ### Week 12
--[MVVM by Yahya Saddiq](https://www.youtube.com/watch?v=Ht87g7WhR2M&t=87s&ab_channel=SwiftZillaEgypt)
+- [MVVM by Yahya Saddiq](https://www.youtube.com/watch?v=Ht87g7WhR2M&t=87s&ab_channel=SwiftZillaEgypt)
