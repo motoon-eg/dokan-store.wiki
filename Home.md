@@ -138,3 +138,7 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 - Data Structure Resources:
   - [CoderHub (Arabic)](https://coderhub.sa)
   - 📚 [Grokking Algorithms: An Illustrated Guide for Programmers and Other Curious People](https://www.amazon.com/Grokking-Algorithms-illustrated-programmers-curious/dp/1617292230)
+
+
+### Week 12
+- MVVM: [MVVM By Yahya Saddiq](https://www.youtube.com/watch?v=Ht87g7WhR2M&t=87s&ab_channel=SwiftZillaEgypt)
