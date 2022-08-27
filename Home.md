@@ -7,7 +7,8 @@ Welcome to the dokan-store wiki!
 ## To start
 Dokan is based on [Fake Store API](https://fakestoreapi.com/docs) and implementing this Figma [file](https://www.figma.com/file/qlqfcxV2osGhV6xIHSoatM/E-Commerce-Mobile-Apps-%231-(Community))
 
-The project is mainly using SPM as package manager. Thus, having a read in Swift Package Manager [docs](https://www.swift.org/package-manager/) will be very helpful 
+- The project is mainly using SPM as package manager. Thus, having a read in Swift Package Manager [docs](https://www.swift.org/package-manager/) will be very helpful 
+- All weeks recordings on [Google Drive](https://drive.google.com/drive/folders/1HAd6E6T7jM8XQ3CPHwHghPCIjzsn7h30)
 
 ### Week 1
 - Sessions: Will be added later. 
@@ -141,4 +142,6 @@ The project is mainly using SPM as package manager. Thus, having a read in Swift
 
 
 ### Week 12
+- Sessions: [Week 12](https://drive.google.com/drive/folders/1ylsMt9plrOa4tdnrWtX71-Lj6NDo7BUR)
 - [MVVM by Yahya Saddiq](https://www.youtube.com/watch?v=Ht87g7WhR2M&t=87s&ab_channel=SwiftZillaEgypt)
+- [The Composable Architecture](https://github.com/pointfreeco/swift-composable-architecture)
