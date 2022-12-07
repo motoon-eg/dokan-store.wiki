@@ -18,7 +18,7 @@ Dokan is based on [Fake Store API](https://fakestoreapi.com/docs) and implementi
 
 
 ### Week 2 
-- Sessions: [Week 2 - Day 1](https://drive.google.com/drive/folders/1VaeaEjyhFOA1nsxABi5VIRSf7hkdZszG) · [Week 2 - Day 2](https://drive.google.com/drive/folders/1v96pXdDh36oOXyVH5V6gY7QbiwuOa1bF)
+- Sessions: [Week 2 - Day 1](https://youtu.be/ncey1TYaLOI) · [Week 2 - Day 2](https://youtu.be/Ck2JTsPO4r4)
 - [Debugging with assert()](https://www.hackingwithswift.com/read/18/3/debugging-with-assert)
 - [Crashlytics iOS](https://firebase.google.com/docs/crashlytics/get-started?platform=ios)
 - [Datadog](https://www.datadoghq.com)
@@ -30,7 +30,7 @@ Dokan is based on [Fake Store API](https://fakestoreapi.com/docs) and implementi
 
 
 ### Week 3
-- Sessions: [Week 3 - Day 1](https://drive.google.com/drive/folders/1Z3iWL-jGmDgKVVhPeTcPEBzs1FDxufBf) . [Week 3 = Day 2](https://drive.google.com/drive/folders/1R1wb1c0bXAdjT_pPz8zKt58F4PHJ3yDF)
+- Sessions: [Week 3 - Day 1](https://youtu.be/RTl_SmB0vA8) . [Week 3 - Day 2 (Part 1)](https://youtu.be/SbN0fT7g3QU) . [Week 3 - Day 2 (Part 2)](https://youtu.be/NOAUL13XUcs) . [Week 3 - Day 2 (Part 3)](https://youtu.be/us9WAqa8YsA) . [Week 3 - Day 2 (Part 4)](https://youtu.be/8DjrrtlHSFU) . [Week 3 - Day 2 (Part 5)](https://youtu.be/cxaQZekLArs)
 - [Commonmark](https://commonmark.org/help/tutorial/)
 - [Clean Architecture with MVVM](https://github.com/kudoleh/iOS-Clean-Architecture-MVVM)
 - [Swift API Design Guidelines](https://www.swift.org/documentation/api-design-guidelines)
@@ -40,7 +40,7 @@ Dokan is based on [Fake Store API](https://fakestoreapi.com/docs) and implementi
 
 
 ### Week 4
-- Sessions: [Week 4 - Day 1](https://drive.google.com/drive/folders/1QWOvvZrFWvw8-5XS3KTOH03BPM0X5ZXJ) . [Week 4 - Day 2](https://drive.google.com/drive/folders/1XRN4lwiiNBmlV0nqB521AKcBjn_UUtwR)
+- Sessions: [Week 4 (Part 1)](https://youtu.be/q7vaMundurE) . [Week 4 (Part 2)](https://youtu.be/pNQUgZg0W1U)
 - Reading List: [Initialization](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html#) . [Deinitialization](https://docs.swift.org/swift-book/LanguageGuide/Deinitialization.html)
 - [Create Xcode File Template](https://johncodeos.com/how-to-create-custom-xcode-file-templates-using-swift/) - [Create Custom Xcode Templates
 ](https://medium.com/mindful-engineering/create-custom-xcode-templates-908fdd14fbd8)
@@ -52,13 +52,13 @@ Dokan is based on [Fake Store API](https://fakestoreapi.com/docs) and implementi
 - [Awesome Swift - An awesome list of Swift related guides](https://github.com/matteocrippa/awesome-swift)
 
 ### Week 5
-- Sessions: [Week 5](https://drive.google.com/drive/folders/15UCw1Nt5ar5n_ffpZ6r0Wp1qiU3n_H_v)
+- Sessions: [Week 5](https://youtu.be/4pI-cy-XQwc)
 - Reading List: [Initialization](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html#) . [Deinitialization](https://docs.swift.org/swift-book/LanguageGuide/Deinitialization.html) . [Optional Chaining](https://docs.swift.org/swift-book/LanguageGuide/OptionalChaining.html) . [Error Handling](https://docs.swift.org/swift-book/LanguageGuide/ErrorHandling.html)
 - [SwiftGen Tutorial for iOS](https://www.raywenderlich.com/23709326-swiftgen-tutorial-for-ios)
 - [Apple - Typography](https://developer.apple.com/design/human-interface-guidelines/foundations/typography/)
 
 ### Week 6
-- Session: [Week 6](https://drive.google.com/drive/folders/1xCMbxXCWnP0fLpsvaGsG4vayWXPXW5Zy)
+- Session: [Week 6](https://youtu.be/a4uRdg4Pplk)
 - Reading List: [Concurrency](https://docs.swift.org/swift-book/LanguageGuide/Concurrency.html) . [Type Casting](https://docs.swift.org/swift-book/LanguageGuide/TypeCasting.html)
 - Week target: [Product Details Screen](https://www.figma.com/file/qlqfcxV2osGhV6xIHSoatM/E-Commerce-Mobile-Apps-%231-(Community)?node-id=2%3A1494)
 - [UITextField](https://developer.apple.com/documentation/uikit/uitextfield)
@@ -70,7 +70,7 @@ Dokan is based on [Fake Store API](https://fakestoreapi.com/docs) and implementi
   - ⭐️ Top Contributor: [@ahmdyasser](https://github.com/ahmdyasser)
 
 ### Week 7
-- Session: [Week 7](https://drive.google.com/drive/folders/1USaexM7lxfZuLi2XUiIBLgmdh1qFs0ev?usp=sharing)
+- Session: [Week 7 (Part 1)](https://youtu.be/hdrtpuCfftcg) . [Week 7 (Part 2)](https://youtu.be/r_IG0JtKVJA)
 - Reading List: [Nested Types](https://docs.swift.org/swift-book/LanguageGuide/NestedTypes.html) . [Extensions](https://docs.swift.org/swift-book/LanguageGuide/Extensions.html) . [Protocols](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)
 - Week target: Continue working on [Product Details Screen](https://www.figma.com/file/qlqfcxV2osGhV6xIHSoatM/E-Commerce-Mobile-Apps-%231-(Community)?node-id=2%3A1494)
 - [Test Doubles in Swift – Dummy, Stub, Fake, Mock and Spy](https://www.appsdeveloperblog.com/test-doubles-in-swift-dummy-stub-fake-mock-and-spy/)
@@ -84,7 +84,7 @@ Dokan is based on [Fake Store API](https://fakestoreapi.com/docs) and implementi
 - [What is iOS Concurrency - Mohamed Tarek | SwiftZilla | (عربي)](https://www.youtube.com/watch?v=lKFTmP5LOOE)
 
 ### Week 8
-- Sessions: [Week 8 - Day 1](https://drive.google.com/drive/folders/17pK-pwSS4UInIn1KrV2v323fuL2bo5kK) . [Week 8 - Day 2](https://drive.google.com/drive/folders/1L6HFvyeLstf8W-jPL8LLQENPVy_fB5SU)
+- Sessions: [Week 8 (Part 1)](https://youtu.be/r_IG0JtKVJA) . [Week 8 - (Part 2)](https://youtu.be/CCREeDnTf6I)
 - Reading List: [Generics](https://docs.swift.org/swift-book/LanguageGuide/Generics.html) . [Opaque Types](https://docs.swift.org/swift-book/LanguageGuide/OpaqueTypes.html)
 - Apply [SwiftFormat](https://github.com/nicklockwood/SwiftFormat) in [#83](https://github.com/motoon-eg/dokan-store/pull/83) & [#84](https://github.com/motoon-eg/dokan-store/pull/84)
 - [Dependency inversion principle](https://en.wikipedia.org/wiki/Dependency_inversion_principle)
@@ -97,7 +97,7 @@ Dokan is based on [Fake Store API](https://fakestoreapi.com/docs) and implementi
 [@MarwaEbrahem](https://github.com/MarwaEbrahem) & [@Ziad](https://github.com/ziadali22)
 
 ### Week 9
-- Sessions: [Week 9](https://drive.google.com/drive/folders/1Mx0c5nc343da7jmqZse1_6DzNxgvz19s)
+- Sessions: [Week 9](hhttps://youtu.be/O1bL-m8gp90)
 - Reading List: [Automatic Reference Counting](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html#)
 - [What is CI/ CD and how it works](https://www.synopsys.com/glossary/what-is-cicd.html)
 - [Fastlane | App automation done right](https://fastlane.tools)
@@ -111,7 +111,7 @@ Dokan is based on [Fake Store API](https://fakestoreapi.com/docs) and implementi
   - Apply networking layer [#5](https://github.com/motoon-eg/dokan-store/pull/5)
 
 ### Week 10
-- Sessions: [Week 10](https://drive.google.com/drive/folders/1lsehuq1q4fYoGuRimP1kFYoTty09B6-d)
+- Sessions: [Week 10 (Part 1)](https://youtu.be/Jq6jSD3zS_w) . [Week 10 (Part 2)](https://youtu.be/QvmXfgQrOrI)
 - Reading List: [Memory Safety](https://docs.swift.org/swift-book/LanguageGuide/MemorySafety.html) . [Access Control](https://docs.swift.org/swift-book/LanguageGuide/AccessControl.html#) . [Advanced Operators](https://docs.swift.org/swift-book/LanguageGuide/AdvancedOperators.html)
 - **How to apply clean architecture cycle through Application → Core → Networking → Domain with `Service Locator`**: [#108](https://github.com/motoon-eg/dokan-store/pull/108)
 - [The Clean Code Blog by Robert C. Martin (Uncle Bob)](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
@@ -128,7 +128,7 @@ Dokan is based on [Fake Store API](https://fakestoreapi.com/docs) and implementi
 
 
 ### Week 11
-- Sessions: [Week 11](https://drive.google.com/drive/folders/1z3VJ8e2Y8W41_3Yh-nbV0fIuq-msE3ht)
+- Sessions: [Week 11](https://youtu.be/zU01-4r5JS0)
 - Apply Coordinator Pattern for Navigation Flow: [#118](https://github.com/motoon-eg/dokan-store/pull/118)
 - [The Coordinator (by. Soroush Khanlou)](https://khanlou.com/2015/01/the-coordinator)
 - [Understanding MVVM-C](https://www.linkedin.com/pulse/understanding-mvvm-c-budhabhooshan-patil/?trk=articles_directory)
@@ -142,6 +142,6 @@ Dokan is based on [Fake Store API](https://fakestoreapi.com/docs) and implementi
 
 
 ### Week 12
-- Sessions: [Week 12](https://drive.google.com/drive/folders/1ylsMt9plrOa4tdnrWtX71-Lj6NDo7BUR)
+- Sessions: [Week 12](https://youtu.be/2KD-MxK7l44)
 - [MVVM by Yahya Saddiq](https://www.youtube.com/watch?v=Ht87g7WhR2M&t=87s&ab_channel=SwiftZillaEgypt)
 - [The Composable Architecture](https://github.com/pointfreeco/swift-composable-architecture)
